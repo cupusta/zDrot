@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zDrot — каталог игр</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="welcome-page">
+        <div class="welcome-box">
+            <h1 class="logo">zDrot</h1>
+            <p class="welcome-subtitle">личный каталог видеоигр</p>
+            <input type="text" id="name-input" placeholder="Ваше имя" maxlength="30"/>
+            <button id="start-btn">Далее →</button>
+        </div>
+    </div>
+
+    <div id="main-page" class="hidden">
+        <header>
+            <span class="logo-small" id="logo-link">zDrot</span>
+            <span id="greeting"></span>
+            <div class="header-buttons">
+                <button id="profile-btn">Мой профиль</button>
+                <button id="logout-btn">Выйти</button>
+            </div>
+        </header>
+        <main id="main-content">
+
+            <section id="search-section">
+                <div class="search-wrap">
+                    <input type="text" id="search-input" placeholder="Найти игру по названию..."/>
+                    <button id="search-btn">Поиск</button>
+                </div>
+                <div id="search-results-grid"></div>
+            </section>
+
+            <section id="feed-section">
+                <h2 class="section-title">Последние рецензии</h2>
+                <div id="feed-list">
+                    <p class="hint">Пока никто не написал рецензий</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <div id="profile-page" class="hidden">
+        <header>
+            <span class="logo-small" id="logo-link-profile">zDrot</span>
+            <span id="profile-greeting"></span>
+            <button id="back-btn">← На главную</button>
+        </header>
+        <main>
+            <h2 class="section-title">Мои игры</h2>
+            <div id="my-games-list">
+                <p class="hint">Вы ещё не добавили ни одной игры</p>
+            </div>
+        </main>
+    </div>
+
+    <div id="modal-overlay" class="hidden">
+        <div id="modal">
+            <button id="modal-close">✕</button>
+            <img id="modal-img" src="" alt=""/>
+            <h2 id="modal-title"></h2>
+            <div id="modal-info"></div>
+
+            <div id="review-form">
+                <h3>Написать рецензию</h3>
+                <div class="score-wrap">
+                    <label>Оценка:</label>
+                    <div id="score-buttons"></div>
+                </div>
+                <textarea id="review-text" placeholder="Ваши впечатления об игре..." rows="4"></textarea>
+                <button id="save-review-btn">Сохранить в избранное</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
